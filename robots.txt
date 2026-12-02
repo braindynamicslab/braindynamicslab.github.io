@@ -3,6 +3,6 @@ layout: null
 sitemap: false
 ---
 User-agent: *
-Disallow:
+Disallow: /papers/conor-dl.pdf
 
 Sitemap: {{ site.url }}/sitemap.xml
