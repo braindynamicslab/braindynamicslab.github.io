@@ -24,8 +24,8 @@
 
 - date: "Oct 2026"
   type: talk
-  label: "Upcoming talk"
-  text: 'Oct 23 — Manish speaks at <a href="https://icchai.com" target="_blank" rel="noopener">ICCHAI 2026</a> (online): &ldquo;Contemplative Neuroscience in the Age of AI: From Scientific Discovery to Education&rdquo;.'
+  label: "Talk"
+  text: 'Manish spoke at <a href="https://icchai.com" target="_blank" rel="noopener">ICCHAI 2026</a> (online): &ldquo;Contemplative Neuroscience in the Age of AI: From Scientific Discovery to Education&rdquo;.'
 
 - date: "Sep 2026"
   type: talk
