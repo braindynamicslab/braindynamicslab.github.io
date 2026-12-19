@@ -2,6 +2,11 @@
 # Fields: date (free text, e.g. "Sep 2026"), type (paper|talk|grant|course|award|member -> tag color),
 #   label (short tag text), text (the item; may include an <a href="..."> link).
 
+- date: "Feb 2027"
+  type: talk
+  label: "Upcoming talk"
+  text: 'Feb 20 — Manish speaks at the <a href="https://iitm-cars3.github.io/conference2027" target="_blank" rel="noopener">International Conference on Linguistic, Philosophical, and Spiritual Traditions of India</a> at IIT Madras, Chennai: &ldquo;New Frontiers in Contemplative Neuroscience: Linking Brain Dynamics and Real-World Evidence&rdquo;.'
+
 - date: "Dec 2026"
   type: paper
   label: "New preprint"

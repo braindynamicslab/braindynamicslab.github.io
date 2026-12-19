@@ -3,6 +3,14 @@
 #   video (embed URL -> shows a "Watch" button + player), event_url (-> "Event page" link),
 #   abstract (shown in the player modal). Keep newest year first.
 
+# ---------------- 2027 ----------------
+- year: 2027
+  title: "New Frontiers in Contemplative Neuroscience: Linking Brain Dynamics and Real-World Evidence"
+  venue: "International Conference on Linguistic, Philosophical, and Spiritual Traditions of India, IIT Madras"
+  location: "Chennai, India"
+  international: true
+  event_url: "https://iitm-cars3.github.io/conference2027"
+
 # ---------------- 2026 ----------------
 - year: 2026
   title: "Contemplative Neuroscience in the Age of AI: From Scientific Discovery to Education"
