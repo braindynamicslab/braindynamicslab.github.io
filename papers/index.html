@@ -23,6 +23,28 @@ categories:
 .filter-count { color:#999; font-size:.8rem; margin:2px 0 18px; }
 .filter-empty { color:#888; font-style:italic; padding:10px 0 30px; display:none; }
 
+/* research map, and the theme picked on it */
+.rm-sec { margin:0 0 34px; padding:0 0 22px; border-bottom:1px solid #eee; }
+.rm-h { font-size:1.4rem; font-weight:400; color:#1f1f1f; margin:0 0 4px; }
+.rm-p { color:#666; font-size:.92rem; margin:0 0 10px; max-width:760px; }
+.theme-chip {
+  display:none; margin-left:10px; border:1px solid currentColor; border-radius:999px; background:#fff;
+  font-size:.78rem; font-weight:600; padding:3px 11px; cursor:pointer;
+}
+.theme-chip.on { display:inline-block; }
+.theme-chip:hover { background:#f7f4f4; }
+
+/* the picked theme's most common keywords */
+.kw-row { display:none; flex-wrap:wrap; gap:6px; margin:-8px 0 20px; }
+.kw-row.on { display:flex; }
+.kw-btn {
+  border:1px solid #ddd; border-radius:999px; background:#fff; color:#555;
+  font-size:.76rem; padding:3px 11px; cursor:pointer; transition:background .15s ease, color .15s ease;
+}
+.kw-n { opacity:.6; margin-left:3px; }
+.kw-btn:hover { border-color:currentColor; color:var(--kw, #800000); }
+.kw-btn[aria-pressed="true"] { background:var(--kw, #800000); border-color:var(--kw, #800000); color:#fff; }
+
 /* timeline: year node on a left rail + papers on the right */
 .year-group { display:grid; grid-template-columns:74px 1fr; column-gap:20px; }
 .year-rail { position:relative; }
@@ -78,6 +100,12 @@ categories:
 .paper-tag:hover { background:#e3d7e3; }
 </style>
 
+<section class="rm-sec">
+  <h2 class="rm-h">Research map</h2>
+  <p class="rm-p">Each dot is a paper. Click a theme to list only its papers below, or click a dot for its abstract and related papers.</p>
+  <script src="/js/research-map.js?v={{ site.time | date: '%s' }}"></script>
+</section>
+
 <div class="row">
   <div class="col-md-12">
     <div class="paper-search">
@@ -86,7 +114,8 @@ categories:
              placeholder="Search by title, author, journal, year, or topic…" aria-label="Search papers">
       <button type="button" id="paperSearchClear" class="paper-search-clear" aria-label="Clear search" style="display:none">&times;</button>
     </div>
-    <div class="filter-count" id="filterCount"></div>
+    <div class="filter-count"><span id="filterCount" aria-live="polite"></span><button type="button" class="theme-chip" id="themeChip"></button></div>
+    <div class="kw-row" id="kwRow" role="group" aria-label="Keywords in this theme"></div>
     <div class="filter-empty" id="filterEmpty">No papers match your search.</div>
   </div>
 </div>
@@ -108,7 +137,7 @@ categories:
       <div class="papers-grid">
   {% endif %}
         {% capture paper_search %}{{ paper.title }} {{ paper.authors }} {{ paper.journal }} {{ paper.year }}{% for t in paper.tags %} {{ t }}{% endfor %}{% endcapture %}
-        <div class="paper-item" data-search="{{ paper_search | strip_html | escape | downcase }}">
+        <div class="paper-item" data-theme="{{ paper.theme | escape }}" data-tags="{{ paper.tags | join: '|' | escape }}" data-search="{{ paper_search | strip_html | escape | downcase }}">
           <div class="paper-card">
             {% if paper.image %}
             <a class="paper-thumb" href="{{ paper.url }}"><img src="{{ paper.image }}" alt="{{ paper.title | escape }}" loading="lazy"></a>
@@ -137,14 +166,30 @@ categories:
   var groups   = document.querySelectorAll('.year-group');
   var countEl  = document.getElementById('filterCount');
   var emptyEl  = document.getElementById('filterEmpty');
+  var chip     = document.getElementById('themeChip');
+  var theme    = '';   // the theme picked on the research map
+  var kwRow    = document.getElementById('kwRow');
+  var keyword  = '';   // a keyword picked within that theme
+  function tagsOf(it) { return (it.getAttribute('data-tags') || '').split('|').filter(Boolean); }
 
   function apply() {
     var q = input.value.trim().toLowerCase();
     var tokens = q ? q.split(/\s+/) : [];
+    // a word of one or two letters ("AI") matches whole words where it can, or it would also find "brain"
+    var tests = tokens.map(function (t) {
+      if (/^[a-z0-9]{1,2}$/.test(t)) {
+        var whole = new RegExp('(^|[^a-z0-9])' + t + '([^a-z0-9]|$)');
+        var test = function (hay) { return whole.test(hay); };
+        if (items.some(function (it) { return test(it.getAttribute('data-search') || ''); })) return test;
+      }
+      return function (hay) { return hay.indexOf(t) !== -1; };
+    });
     var visible = 0;
     items.forEach(function (it) {
       var hay = it.getAttribute('data-search') || '';
-      var show = tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+      var show = (!theme || it.getAttribute('data-theme') === theme) &&
+        (!keyword || tagsOf(it).indexOf(keyword) !== -1) &&
+        tests.every(function (test) { return test(hay); });
       it.style.display = show ? '' : 'none';
       if (show) visible++;
     });
@@ -157,13 +202,52 @@ categories:
       g.style.display = any ? '' : 'none';
     });
     emptyEl.style.display = visible ? 'none' : 'block';
-    countEl.textContent = q
+    countEl.textContent = q || theme
       ? 'Showing ' + visible + ' of ' + items.length + ' papers'
       : 'Showing all ' + items.length + ' papers';
     clearBtn.style.display = q ? '' : 'none';
   }
 
   input.addEventListener('input', apply);
+
+  // the picked theme's keywords, most common first; one that every paper has, or only one has, narrows nothing
+  function keywordButtons(color) {
+    keyword = ''; kwRow.textContent = '';
+    var inTheme = theme ? items.filter(function (it) { return it.getAttribute('data-theme') === theme; }) : [];
+    var n = {};
+    inTheme.forEach(function (it) { tagsOf(it).forEach(function (t) { n[t] = (n[t] || 0) + 1; }); });
+    var top = Object.keys(n).filter(function (t) { return n[t] > 1 && n[t] < inTheme.length; })
+      .sort(function (a, b) { return n[b] - n[a] || a.localeCompare(b); }).slice(0, 8);
+    if (color) kwRow.style.setProperty('--kw', color);
+    top.forEach(function (t) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'kw-btn'; b.textContent = t;
+      var c = document.createElement('span'); c.className = 'kw-n'; c.textContent = ' ' + n[t]; b.appendChild(c);
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () {
+        keyword = keyword === t ? '' : t;
+        Array.prototype.forEach.call(kwRow.children, function (o) { o.setAttribute('aria-pressed', String(o === b && !!keyword)); });
+        apply();
+      });
+      kwRow.appendChild(b);
+    });
+    kwRow.classList.toggle('on', top.length > 0);
+  }
+
+  // a theme picked on the research map shows only its papers
+  window.addEventListener('research-map:theme', function (e) {
+    theme = e.detail ? e.detail.name : '';
+    chip.textContent = theme ? theme + ' \u00d7' : '';
+    chip.setAttribute('aria-label', theme ? 'Show all themes, not only ' + theme : '');
+    chip.style.color = theme ? e.detail.color : '';
+    chip.classList.toggle('on', !!theme);
+    keywordButtons(e.detail && e.detail.color);
+    apply();
+  });
+  chip.addEventListener('click', function () {
+    window.dispatchEvent(new CustomEvent('research-map:clear'));
+    theme = ''; chip.classList.remove('on'); keywordButtons(); apply();
+  });
   clearBtn.addEventListener('click', function () { input.value = ''; apply(); input.focus(); });
 
   // clicking a tag chip on a card searches for that term

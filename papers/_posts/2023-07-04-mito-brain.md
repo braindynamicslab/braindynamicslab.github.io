@@ -4,6 +4,7 @@ title: Brain mitochondrial diversity and network organization predict anxiety-li
 image: /images/papers/mito-brain.png
 authors: Rosenberg A., Saggar M., Rogu P., Sandi C., Dumitriu D., Anacker C., Picard M. 
 year: 2023
+preprint_year: 2021
 ref: Rosenberg, A., Saggar, M., Rogu, P., Sandi, C., Dumitriu, D., Anacker, C., Picard, M. (2023) Nature Communications
 journal: "Nature Communications"
 doi: 10.1038/s41467-023-39941-0

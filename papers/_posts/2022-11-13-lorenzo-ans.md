@@ -9,7 +9,7 @@ journal: "Psychophysiology"
 doi: 10.1111/psyp.14218
 github:
 pdf: /pdfs/papers/lorenzo-ans-pp.pdf
-tags: [emotion, physiology, EEG, states]
+tags: [emotion, physiology, states]
 theme: "Brain dynamics, TDA, and embedding"
 ---
 

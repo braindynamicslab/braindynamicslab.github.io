@@ -11,7 +11,7 @@ github:
 pdf: /pdfs/papers/naama-chapter.pdf
 supplement: 
 movie: 
-tags: [creativity, social, perspective, meta-analysis]
+tags: [creativity, social, perspective, review]
 theme: "Creativity & social interaction"
 ---
 

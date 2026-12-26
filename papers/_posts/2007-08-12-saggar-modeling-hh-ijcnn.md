@@ -11,7 +11,7 @@ github:
 pdf: /pdfs/papers/saggar-modeling-hh-ijcnn.pdf
 supplement: 
 movie: 
-tags: [modeling, machine learning, artificial intelligence, single neuron]
+tags: [modeling, machine learning, artificial intelligence (AI), single neuron]
 theme: "Computational modeling"
 ---
 

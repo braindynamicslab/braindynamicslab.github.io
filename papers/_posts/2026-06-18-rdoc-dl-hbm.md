@@ -11,7 +11,7 @@ github: https://github.com/braindynamicslab/dl-task-contrast-prediction
 pdf: /pdfs/papers/madsen-lee-dl.pdf
 biorxiv: https://www.biorxiv.org/content/10.1101/2024.09.10.612309v4
 
-tags: [deep learning, resting-state functional connectivity, prediction, individual variation]
+tags: [artificial intelligence (AI), deep learning, resting-state functional connectivity, prediction, individual variation]
 theme: "Computational modeling"
 projects: [rdoc-r01]
 ---
