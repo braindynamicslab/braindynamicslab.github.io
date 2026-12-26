@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/saggar-modeling-memory-cogsci.pdf
 supplement: 
 movie: 
-tags: [modeling]
+tags: [modeling, cognition, memory, decision making]
+theme: "Computational modeling"
 ---
 
 # Abstract

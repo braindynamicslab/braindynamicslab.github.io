@@ -9,7 +9,8 @@ journal: "Neuron"
 doi: 10.1016/j.neuron.2023.01.014
 github:
 pdf: /pdfs/papers/pines.pdf
-tags: [development, brain-dynamics]
+tags: [development, brain dynamics, waves, modeling]
+theme: "Development & genetics"
 ---
 
 # Abstract

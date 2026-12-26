@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/bruno-hosseini-saggar-cerebral-cortex.pdf
 supplement: 
 movie: 
-tags: [genetics]
+tags: [genetics, connectivity, structural connectivity, autism]
+theme: "Development & genetics"
 projects: [quantrest]
 ---
 

@@ -9,7 +9,8 @@ journal: "BioRxiv"
 doi: 10.1101/2024.06.16.599236
 github:
 pdf: /pdfs/papers/yinming-dense.pdf
-tags: [TMS, methods]
+tags: [TMS, deep phenotyping, concurrent TMS-EEG, connectivity]
+theme: "Precision psychiatry & neuromodulation"
 projects: [neuromod]
 ---
 

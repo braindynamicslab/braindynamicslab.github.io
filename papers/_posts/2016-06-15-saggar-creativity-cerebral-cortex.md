@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/saggar-creativity-cerebral-cortex.pdf
 supplement: 
 movie: 
-tags: [creativity]
+tags: [creativity, design thinking, connectivity, intervention]
+theme: "Creativity & social interaction"
 projects: [ccbp]
 ---
 

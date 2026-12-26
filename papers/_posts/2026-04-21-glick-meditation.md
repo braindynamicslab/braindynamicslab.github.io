@@ -10,7 +10,8 @@ doi: 10.64898/2026.04.19.26351219
 github:
 pdf: /pdfs/papers/glick-meditation.pdf
 biorxiv: 
-tags: [meditation]
+tags: [meditation, psychiatry, digital intervention, randomized controlled trial]
+theme: "Meditation & psychedelics"
 ---
 
 # Abstract

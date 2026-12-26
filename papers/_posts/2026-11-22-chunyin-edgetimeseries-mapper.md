@@ -10,7 +10,8 @@ doi: 10.1038/s42003-026-11292-8
 github:
 pdf: /pdfs/papers/chunyin-comm-bio.pdf
 biorxiv: https://www.biorxiv.org/content/10.64898/2026.04.30.722005v1
-tags: [TDA, brain-dynamics]
+tags: [TDA, brain dynamics, edge time series, individual variation]
+theme: "Brain dynamics, TDA, and embedding"
 ---
 
 # Abstract

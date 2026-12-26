@@ -10,7 +10,8 @@ doi: 10.1038/s41380-026-03837-4
 github: 
 pdf: /pdfs/papers/snt-model2.pdf
 biorxiv: https://www.medrxiv.org/content/10.1101/2025.08.13.25333640v1
-tags: [depression, TMS, modeling]
+tags: [depression, TMS, mean-field modeling, SNT]
+theme: "Precision psychiatry & neuromodulation"
 projects: [neuromod]
 ---
 

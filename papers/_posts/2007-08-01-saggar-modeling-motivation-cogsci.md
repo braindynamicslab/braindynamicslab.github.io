@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/saggar-modeling-motivation-cogsci.pdf
 supplement: 
 movie: 
-tags: [modeling]
+tags: [modeling, cognition, motivation, learning and memory]
+theme: "Computational modeling"
 ---
 
 # Abstract

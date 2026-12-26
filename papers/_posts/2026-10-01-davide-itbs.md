@@ -10,7 +10,8 @@ doi: 10.1016/j.biopsych.2026.09.027
 github:
 pdf: /pdfs/papers/davide-itbs.pdf
 biorxiv: https://www.biorxiv.org/content/10.1101/2025.04.23.648963v1
-tags: [depression, TMS, modeling]
+tags: [depression, TMS, mean-field modeling, E/I imbalance]
+theme: "Computational modeling"
 projects: [neuromod]
 ---
 

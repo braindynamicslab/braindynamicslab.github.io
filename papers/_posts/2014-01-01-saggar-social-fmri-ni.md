@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/saggar-social-fmri-ni.pdf
 supplement: 
 movie: 
-tags: [social]
+tags: [social, gesture processing, fMRI, movies]
+theme: "Creativity & social interaction"
 ---
 
 # Abstract

@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/leikauf-adhd-clustering.pdf
 supplement: 
 movie: 
-tags: [psychiatry]
+tags: [biotypes, machine learning, ADHD, development]
+theme: "Precision psychiatry & neuromodulation"
 ---
 
 # Abstract

@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/saggar-pictionary-sci-reports.pdf
 supplement: 
 movie: 
-tags: [creativity]
+tags: [creativity, naturalistic, fMRI, sketching]
+theme: "Creativity & social interaction"
 projects: [ccbp]
 ---
 

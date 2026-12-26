@@ -9,7 +9,8 @@ journal: "medRxiv"
 doi: 10.64898/2026.07.20.26358512
 biorxiv: https://www.medrxiv.org/content/10.64898/2026.07.20.26358512v1
 pdf: /pdfs/papers/ken-ibogaine.pdf
-tags: [psychedelics, brain-dynamics]
+tags: [psychedelics, brain dynamics, TBI, ibogaine]
+theme: "Meditation & psychedelics"
 ---
 
 ### Abstract

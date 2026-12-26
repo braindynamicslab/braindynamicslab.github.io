@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/green-saggar-cerebral-cortex.pdf
 supplement: 
 movie: 
-tags: [genetics]
+tags: [genetics, connectivity, cognition, Turner syndrome]
+theme: "Development & genetics"
 ---
 
 # Abstract

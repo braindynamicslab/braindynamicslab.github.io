@@ -10,7 +10,8 @@ doi: 10.64898/2025.12.27.696696
 github:
 pdf: /pdfs/papers/caleb-sv-tda.pdf
 biorxiv: https://www.biorxiv.org/content/10.64898/2025.12.27.696696v1
-tags: [TDA, brain-dynamics, psychiatry]
+tags: [TDA, brain dynamics, rumination, self-viewing]
+theme: "Brain dynamics, TDA, and embedding"
 ---
 
 # Abstract

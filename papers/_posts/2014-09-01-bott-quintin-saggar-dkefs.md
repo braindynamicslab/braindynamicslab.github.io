@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/bott-quintin-saggar-dkefs.pdf
 supplement: 
 movie: 
-tags: [creativity]
+tags: [creativity, cognition, intervention, randomized controlled trial]
+theme: "Creativity & social interaction"
 projects: [ccbp]
 ---
 

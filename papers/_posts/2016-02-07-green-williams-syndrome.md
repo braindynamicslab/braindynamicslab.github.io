@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/green-williams-syndrome.pdf
 supplement: 
 movie: 
-tags: [genetics]
+tags: [genetics, morphometry, Williams syndrome, MRI]
+theme: "Development & genetics"
 ---
 
 # Abstract

@@ -10,7 +10,8 @@ doi: 10.1016/j.bpsc.2026.02.001
 github:
 pdf: /pdfs/papers/malvika-ibogaine.pdf
 biorxiv: 
-tags: [psychedelics]
+tags: [psychedelics, TBI, ibogaine, PTSD]
+theme: "Meditation & psychedelics"
 ---
 
 # Abstract

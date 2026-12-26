@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/saggar-tsalikian-diabetes.pdf
 supplement: 
 movie: 
-tags: [development]
+tags: [development, diabetes, connectivity, fMRI]
+theme: "Development & genetics"
 projects: [quantrest]
 ---
 

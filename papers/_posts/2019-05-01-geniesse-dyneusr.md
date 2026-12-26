@@ -9,7 +9,8 @@ journal: "Network Neuroscience"
 doi: 10.1162/netn_a_00093
 github: http://github.com/braindynamicslab/dyneusr/
 pdf: /pdfs/papers/geniesse_dyneusr_netneu.pdf
-tags: [TDA, methods]
+tags: [TDA, methods, brain dynamics, Mapper]
+theme: "Brain dynamics, TDA, and embedding"
 projects: [quantrest, dp2]
 ---
 

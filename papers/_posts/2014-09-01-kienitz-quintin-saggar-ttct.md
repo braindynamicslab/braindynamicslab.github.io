@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/kienitz-quintin-saggar-ttct.pdf
 supplement: 
 movie: 
-tags: [creativity]
+tags: [creativity, intervention, randomized controlled trial, design thinking]
+theme: "Creativity & social interaction"
 projects: [ccbp]
 ---
 

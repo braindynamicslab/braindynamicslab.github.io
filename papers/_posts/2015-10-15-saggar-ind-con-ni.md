@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/saggar-ind-con-ni.pdf
 supplement:
 movie:
-tags: [methods]
+tags: [methods, connectivity, structural connectivity, individual variation]
+theme: "Brain dynamics, TDA, and embedding"
 projects: [quantrest]
 ---
 

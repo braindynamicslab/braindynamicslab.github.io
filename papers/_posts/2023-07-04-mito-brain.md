@@ -10,7 +10,8 @@ doi: 10.1038/s41467-023-39941-0
 github:
 pdf: /pdfs/papers/rosenberg-natcomm.pdf
 biorxiv: https://doi.org/10.1101/2021.06.02.446767
-tags: [mitochondria]
+tags: [mitochondria, TDA, emotion, mechanistic]
+theme: "Development & genetics"
 projects: [comp-mito]
 ---
 

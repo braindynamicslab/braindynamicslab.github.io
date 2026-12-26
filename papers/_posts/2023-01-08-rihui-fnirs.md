@@ -9,7 +9,8 @@ journal: "NeuroPhotonics"
 doi: 10.1117/1.NPh.10.1.013505
 github:
 pdf: /pdfs/papers/rihui_fnirs.pdf
-tags: [psychiatry, methods]
+tags: [psychiatry, methods, meta-analysis, fNIRS]
+theme: "Precision psychiatry & neuromodulation"
 ---
 
 # Abstract

@@ -9,7 +9,8 @@ journal: "eNeuro"
 doi: 10.1523/ENEURO.0384-19.2019
 github:
 pdf: /pdfs/papers/saggar-eneuro.pdf
-tags: [psychiatry]
+tags: [psychiatry, modeling, perspective, meta-analysis]
+theme: "Precision psychiatry & neuromodulation"
 projects: [quantrest, dp2]
 ---
 

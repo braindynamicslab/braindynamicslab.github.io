@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/saggar-mean-field-meditation-ni.pdf
 supplement: 
 movie: 
-tags: [meditation, modeling]
+tags: [meditation, mean-field modeling, EEG, intervention]
+theme: "Meditation & psychedelics"
 projects: [meditation]
 ---
 

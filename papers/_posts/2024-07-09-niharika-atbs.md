@@ -9,7 +9,8 @@ journal: "Mental Health Research"
 doi: 10.1038/s44184-024-00073-y
 github:
 pdf: /pdfs/papers/niharika-atbs.pdf
-tags: [depression, TMS]
+tags: [depression, TMS, SNT, connectivity]
+theme: "Precision psychiatry & neuromodulation"
 projects: [neuromod]
 ---
 

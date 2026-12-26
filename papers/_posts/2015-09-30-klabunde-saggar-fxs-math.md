@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/klabunde-saggar-fxs-math.pdf
 supplement: 
 movie: 
-tags: [genetics]
+tags: [genetics, cognition, autism, math]
+theme: "Development & genetics"
 ---
 
 # Abstract

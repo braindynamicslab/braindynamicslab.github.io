@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/saggar-genetic-algorithms-ieee-smc.pdf
 supplement: 
 movie: 
-tags: [methods]
+tags: [machine learning, methods, evolutionary computing, data mining]
+theme: "Computational modeling"
 ---
 
 # Abstract

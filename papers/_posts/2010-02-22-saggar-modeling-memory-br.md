@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/saggar-modeling-memory-br.pdf
 supplement: 
 movie: 
-tags: [modeling]
+tags: [modeling, cognition, priming, fMRI]
+theme: "Computational modeling"
 ---
 
 # Abstract

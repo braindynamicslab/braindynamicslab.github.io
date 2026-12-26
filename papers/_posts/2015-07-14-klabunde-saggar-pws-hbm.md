@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/klabunde-saggar-pws-hbm.pdf
 supplement: 
 movie: 
-tags: [genetics]
+tags: [genetics, development, Prader-Willi syndrome, self-injury]
+theme: "Development & genetics"
 ---
 
 # Abstract

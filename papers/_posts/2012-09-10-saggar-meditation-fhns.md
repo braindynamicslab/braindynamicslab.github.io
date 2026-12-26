@@ -11,7 +11,8 @@ github:
 pdf: /pdfs/papers/saggar-meditation-fhns.pdf
 supplement: 
 movie: 
-tags: [meditation]
+tags: [meditation, intervention, EEG, randomized controlled trial]
+theme: "Meditation & psychedelics"
 projects: [meditation]
 ---
 
